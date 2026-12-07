@@ -97,7 +97,6 @@ class mmt_block_scaled_q5_0_tiled(CustomOp):
         n, group0, _ = qs_tensor_type.shape
         a_type_str = str(a_tensor_type.element_type)
         scale_type_str = str(d_tensor_type.element_type)
-
         template_file = "mmt_block_scaled_q5_0_tiled_3d.mlir"
         target_function_name = (
             f"amdsharktank_mmt_block_scaled_q5_0_tiled_3d_{n}_{k}_{m0}x{n0}x{k0}_{a_type_str}"
